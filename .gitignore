@@ -1,0 +1,10 @@
+# Runtime SQLite database files (auto-created & seeded on first start)
+backend/data/*.sqlite
+backend/data/*.sqlite-wal
+backend/data/*.sqlite-shm
+
+# Dependencies & OS/Editor artifacts
+node_modules/
+.DS_Store
+*.log
+.env

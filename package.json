@@ -1,0 +1,15 @@
+{
+  "name": "collegetech-fest-management-system",
+  "version": "1.0.0",
+  "description": "CollegeTech Fest Management System (CTFMS) - Full-stack portal with REST API, SQLite, and responsive SPA",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "seed": "node backend/src/seed.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
